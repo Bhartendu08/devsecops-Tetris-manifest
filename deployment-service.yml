@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: tetris
-        image: bhartendu11/tetrisv1:latest
+        image: bhartendu11/tetrisv2:latest
         ports:
         - containerPort: 3000   # Use port 3000
 
